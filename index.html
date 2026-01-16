@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Password Palace Guard 🔐</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Password Palace Guard 🔐</h1>
+  <p>Check your password strength and learn how to stay safe online!</p>
+</header>
+
+<div class="container">
+
+  <!-- PASSWORD INPUT SECTION -->
+  <section class="input-section">
+    <h2>Enter Your Password</h2>
+    <input type="password" id="pwd" placeholder="Type your password here..." onkeyup="check()">
+    <div class="buttons">
+      <button id="showBtn">Show</button>
+      <button id="generateBtn">Generate Strong Password</button>
+      <button id="darkBtn">Toggle Dark Mode</button>
+    </div>
+  </section>
+
+  <!-- STRENGTH METER SECTION -->
+  <section class="strength-section">
+    <h2>Password Strength</h2>
+    <div class="bar">
+      <div id="fill"></div>
+    </div>
+    <p id="result"></p>
+    <p id="time"></p>
+  </section>
+
+  <!-- EDUCATIONAL SECTION -->
+  <section class="edu-section">
+    <button id="moreBtn">More Tips & Fun Facts</button>
+    <div id="edu">
+      <h3>How to Create Strong Passwords</h3>
+      <ul>
+        <li>Use at least 12 characters</li>
+        <li>Mix uppercase and lowercase letters</li>
+        <li>Add numbers and special symbols (@, #, $, etc.)</li>
+        <li>Avoid names, birthdays, or common words</li>
+        <li>Use unique passwords for each account</li>
+      </ul>
+      <h3>Fun Facts 🤯</h3>
+      <p id="fact"></p>
+      <h3>Did You Know?</h3>
+      <ul>
+        <li>90% of passwords are vulnerable to brute-force attacks if too short.</li>
+        <li>Using a passphrase like "PurpleTiger$Sky!" is stronger than single words.</li>
+        <li>Two-factor authentication prevents hacking even if your password is weak.</li>
+      </ul>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>Created by Maryam | Cybersecurity Awareness Project</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
+
